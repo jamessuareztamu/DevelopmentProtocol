@@ -37,3 +37,16 @@ This protocol governs the security review, installation, update, and continued u
 ## Installation decision gate
 
 Approve installation only when owner approval is recorded, required scans have adequate verified coverage, no high or critical findings remain unresolved, lower-severity findings have been reviewed, external transfers and costs have been separately approved when applicable, and independent review is complete for elevated-risk tools.
+
+## Owner-authorized exception EX-001 — NVIDIA SkillSpector 2.14.0
+
+Approved by the owner on 2026-12-19. Applies exclusively to the official NVIDIA SkillSpector 2.14.0 distribution; no other tool or version inherits this exception.
+
+- UPR-031: Standard static scanning is permitted without a custom launcher. Supply `--no-llm` on every scan. External LLM analysis remains prohibited.
+- UPR-037: Online dependency vulnerability checks through OSV.dev are authorized, limited to dependency names and versions. No private source code, skill contents, credentials or other private scan data may be transmitted. An offline OSV database is not mandatory for this exception.
+- UPR-039: The owner accepts the reported native Windows functionality qualification with these exceptions. Individual scans must still report incomplete coverage; complementary review remains required for unsupported components. This is not blanket qualification of scanned tools.
+- UPR-040: Retain the existing SkillSpector-specific independent-review exemption under UPR-032.
+
+All other UPR-001–042 requirements remain unchanged, including zero additional spending, explicit update approval, project-specific records, and blocking installation of tools with unresolved high or critical findings. Review findings regardless of scanner exit status. This exception does not authorize external LLM analysis, additional installations, or any broader external transfer.
+
+Qualification basis: owner-supplied Windows report for 2.14.0, including successful synthetic static scans and reported official wheel verification. The original REVISE verdict and privacy limitations remain historical evidence; the owner accepts use within this limited scope. No independent rerun is claimed.
