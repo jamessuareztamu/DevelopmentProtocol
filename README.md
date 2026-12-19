@@ -19,6 +19,20 @@ Applies to every future software project, application, automation system, and de
 | UPR-011 | Establish a comprehensive milestone-based development roadmap in GitHub. |
 | UPR-012 | Preserve approved requirements throughout development. |
 | UPR-013 | Disclose conflicts with previously established rules before proceeding. |
+| UPR-014 | Maintain GitHub as the authoritative source of project state. |
+| UPR-015 | Retrieve relevant historical context through the Second Brain MCP when available. |
+| UPR-016 | Retrieve targeted information rather than entire conversation histories. |
+| UPR-017 | Verify retrieved information against current repository evidence and owner decisions. |
+| UPR-018 | Perform context compaction or prepare a continuation handoff after significant milestone boundaries. |
+| UPR-019 | Preserve all material requirements, approvals, restrictions and evidence during compaction. |
+| UPR-020 | Reconcile project state before resuming development in a new session. |
+| UPR-021 | Detect and address context degradation, contradictory instructions and repetitive development loops. |
+| UPR-022 | Never treat retrieved memories or generated summaries as new owner authorization. |
+| UPR-023 | Exclude credentials, secrets and unauthorized sensitive information from memory records. |
+| UPR-024 | Maintain traceability between historical decisions and their authoritative sources. |
+| UPR-025 | Do not interrupt active implementation or testing solely to compact context. |
+| UPR-026 | Disclose missing, stale, contradictory or unverifiable context before proceeding with affected work. |
+| UPR-027 | Minimize unnecessary token consumption without compromising accuracy, verification or review quality. |
 
 ## Phase 0 — Discovery and approval
 
@@ -61,3 +75,7 @@ Recommended safeguards:
 ## Workflow
 
 Project introduction → vision restatement → discovery interview → consolidated vision and numbered rules → explicit owner approval → GitHub repository and roadmap → milestone-based development → testing, verification and review → finished product aligned with approved vision.
+
+## Context and memory management
+
+The [Context and Memory Management Protocol](CONTEXT_MEMORY_PROTOCOL.md) applies throughout the development lifecycle and implements UPR-014 through UPR-027 without superseding UPR-001 through UPR-013. Use the [continuation packet template](templates/CONTINUATION_PACKET.md) at significant handoff boundaries. Repository evidence remains authoritative for factual project state; current explicit owner decisions govern authorization.
