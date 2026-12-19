@@ -18,6 +18,7 @@ No skill, plugin, MCP server, installer or generated specification may override 
 | [Serena](https://github.com/oraios/serena) | Local MCP, explicit project scope | Symbol navigation and code understanding | Pilot | $0 |
 | [Playwright CLI + Skills](https://github.com/microsoft/playwright-cli) | User-level CLI/skill, isolated browser | UI workflow verification | UI projects | $0 |
 | [Impeccable](https://github.com/pbakaus/impeccable) | User-level skill, design guidance | Visual design, critique and polish | UI projects | $0 |
+| [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design) | Standalone skill | Visual design, implementation guidance and critique | UI projects | $0 |
 | [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) | Selected skills, user-level | React/Next.js implementation quality | Framework-specific | $0 |
 | [Semgrep Skills](https://github.com/semgrep/skills) | Selected skills, user-level | Secure coding guidance | High, beta pilot | $0 |
 | [Hypothesis](https://github.com/HypothesisWorks/hypothesis) | Project dev dependency | Property-based tests | Python/logic-heavy | $0 |
@@ -148,7 +149,7 @@ Examples below identify upstream methods, not executable authorization. Replace 
 
 - Superpowers shapes the process; Spec Kit is optional for spec-heavy work and should not create redundant approval steps. The original UPR-001–UPR-013 remain authoritative.
 - Context7 provides public upstream documentation. Serena provides local code intelligence. Neither authorizes transmitting private source or accessing other repositories. Codex's existing navigation remains available when Serena's pilot is not useful.
-- Impeccable is preferred for visual design decisions and Vercel's selected skills for framework implementation. Playwright gives observed functional evidence; it does not replace visual review.
+- For visual design, use the owner-accepted standalone Anthropic Frontend Design skill or Impeccable references within the approved project scope. Consult the [current toolkit dispositions](DEVELOPMENT_TOOLKIT_STATUS.md#owner-accepted-security-reconciliation-aisec-r3-exec-02) before choosing a candidate. Keep Impeccable hooks and detector outside the qualified scope. Playwright provides observed functional evidence. Visual review remains a separate step.
 - Semgrep Skills guide secure implementation; Gitleaks and OSV-Scanner provide different defensive checks. None replaces independent review or constitutes blanket certification.
 - Hypothesis complements, not replaces, existing deterministic unit/integration tests and approved mathematical specifications. Ruff is for scoped Python quality checks; uv is optional environment management where compatible. Never force toolchain migration.
 - Default private-data posture: no raw credentials, personal data, sensitive logs, protected research, or private repo contents sent to an additional third party. A public DevelopmentProtocol contains only generic tool guidance and public links, not host inventories, tokens, screenshots, repo-specific secrets or private operational details.
