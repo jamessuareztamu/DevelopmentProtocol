@@ -76,6 +76,10 @@ Recommended safeguards:
 
 Project introduction → vision restatement → discovery interview → consolidated vision and numbered rules → explicit owner approval → GitHub repository and roadmap → milestone-based development → testing, verification and review → finished product aligned with approved vision.
 
+## AI skill security
+
+The [AI Skill Security Protocol](AI_SKILL_SECURITY_PROTOCOL.md) defines UPR-028 through UPR-042 for security review, scanning, installation approval, update approval, privacy, and evidence across projects. It supplements UPR-001 through UPR-027.
+
 ## Context and memory management
 
 The [Context and Memory Management Protocol](CONTEXT_MEMORY_PROTOCOL.md) applies throughout the development lifecycle and implements UPR-014 through UPR-027 without superseding UPR-001 through UPR-013. Use the [continuation packet template](templates/CONTINUATION_PACKET.md) at significant handoff boundaries. Repository evidence remains authoritative for factual project state; current explicit owner decisions govern authorization.
