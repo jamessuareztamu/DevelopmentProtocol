@@ -1,5 +1,19 @@
 # Universal Development Toolkit — Qualification Status
 
+## Owner-accepted security reconciliation (AISEC-R3-EXEC-02)
+
+Current dispositions supplement the historical qualification snapshot below. This review used `f874edcca41568d0b2e0519a8f4d1483b9589038` and the [AI Skill Security Protocol](AI_SKILL_SECURITY_PROTOCOL.md).
+
+| Reviewed component | Current disposition and evidence |
+|---|---|
+| [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design) `c82f95bc9d46711013adb11f692bcd915f559ce0` | **QUALIFIED — OWNER ACCEPTED.** Only `frontend-design` was installed. Its two reviewed files had complete static coverage, no bundled executable scripts or runtime dependencies, and one reviewed contextual false positive. Codex discovery and a synthetic design exercise succeeded. Project use remains subject to applicable approvals. |
+| Impeccable 4.13.16 | **QUALIFIED — REFERENCE-ONLY, OWNER ACCEPTED.** Two Codex and three Claude user hook handlers were removed. Both configurations parsed and private backup integrity was verified. Executable detector use and automatic hooks remain unauthorized. Verification covered the identified user-level files. |
+| NVIDIA SkillSpector 2.14.0 | **QUALIFIED — EX-001 scope.** Official pinned distribution for static scanning with `--no-llm` on every scan. EX-001 permits online OSV dependency name/version checks. External LLM analysis is prohibited. Report incomplete coverage and use appropriate complementary review. |
+| Local ParlayAPI MCP, Superpowers 7.1.0 brainstorming, Caveman 4.0.1 caveman-compress | **SUSPENDED.** Local ParlayAPI session attribution and process disposition remain open. The separate hosted connector remains on hold with permissions and billing unknown. |
+| UI UX Pro Max v2.15.0 and full Vercel Agent Skills comparative candidate at `18e8440f8e9eebe072fe1617bf19af957e942a97` | **BLOCKED** in the reviewed package scopes. Future versions and separately reviewed subsets require their own evidence and approval. |
+
+Affected optional Caveman modules and the Sites starter remain withheld from adoption. Dependency remediation and project-specific use require their own authorization. Raw evidence remains in the owner's private audit archive.
+
 **Status:** Reported qualification complete with exceptions; adoption may proceed within the approved scope. This is a sanitized status snapshot dated 2026-12-18, not a machine inventory, a security certification, a new development rule, or authorization for new installations.
 
 ## Governing baseline
